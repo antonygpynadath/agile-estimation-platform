@@ -1,0 +1,17 @@
+{
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "blankLineAfterImports": true,
+  "blankLineAfterBlocks": true,
+  "blankLineAfterStatement": true,
+  "spaceBeforeFunctionParenthesis": true,
+  "spaceBeforeBlockStatements": true,
+  "semi": true,
+  "printWidth": 100,
+  "tabWidth": 2,
+  "useTabs": false,
+  "bracketSpacing": true,
+  "arrowParens": "always",
+  "jsxSingleQuote": false,
+  "endOfLine": "auto"
+}
